@@ -1,250 +1,215 @@
-<div align="center">
+\<div align="center">
 
-# 👋 Hi, I'm Prakash Chaurasia
+# PRAKASH CHAURASIA
 
-### 🚀 Software Developer | Java Developer | Full Stack Developer
+### Software Developer | Java Developer | Full Stack Developer
 
-**Turning Ideas Into Code | Building Modern Applications | Exploring Innovation**
+Building practical software solutions and modern web experiences.
 
-<p>
-  <a href="https://3-d-portfolio-prakash.vercel.app/">
-    <img src="https://img.shields.io/badge/🚀_3D_PORTFOLIO-Explore_Now-6C63FF?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/prakash-chaurasia-a629132a1/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/PrakashChaurasia959">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+\<br/>
 
-🎓 B.Tech Computer Science & Engineering  
-📍 Lucknow, Uttar Pradesh, India
+\<a href="[https://3-d-portfolio-prakash.vercel.app](https://3-d-portfolio-prakash.vercel.app)">
+&#x20; \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>
+\</a>
+\<a href="[https://linkedin.com/in/prakash-chaurasia-a629132a1/](https://linkedin.com/in/prakash-chaurasia-a629132a1/)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+\</a>
+\<a href="[https://github.com/PrakashChaurasia959](https://github.com/PrakashChaurasia959)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+\</a>
 
-</div>
+\<br/>\<br/>
 
----
+**B.Tech — Computer Science & Engineering**
+Lucknow, Uttar Pradesh, India
 
-## 👨‍💻 About Me
-
-I am an aspiring software developer passionate about designing, developing, and deploying modern software applications.
-
-My primary interests include Java development, backend engineering, full-stack development, and interactive digital experiences. I enjoy working on real-world problems and building applications that combine functionality with a great user experience.
-
-- ☕ Java Programming and Object-Oriented Development.
-- ⚙️ Advanced Java and Spring Boot learning.
-- 💻 React.js, JavaScript and TypeScript.
-- 🧠 Data Structures, Algorithms and Problem Solving.
-- 🔌 REST API Development and Integration.
-- 🗄️ Database Design and Management.
-- 🚀 Application Development and Cloud Deployment.
+\</div>
 
 ---
 
-## 🌌 Featured Work — 3D Developer Portfolio
+## PROFESSIONAL SUMMARY
 
-<div align="center">
+Computer Science student and aspiring Software Developer with an interest in Java development, backend engineering, and full-stack application development.
 
-### EXPERIENCE MY DIGITAL WORLD
+Experienced in building modern web applications using React, TypeScript, REST APIs, and database technologies. Interested in writing maintainable code, solving practical problems, and developing reliable software solutions.
 
-<a href="https://3-d-portfolio-prakash.vercel.app/">
-  <img src="https://img.shields.io/badge/EXPLORE_3D_PORTFOLIO-6C63FF?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+Currently strengthening my knowledge of **Java, Advanced Java, Spring Boot, Data Structures and Algorithms**, and backend development.
 
-**A modern interactive 3D portfolio presenting my technical skills, projects, and development journey.**
+---
 
-</div>
+## TECHNICAL SKILLS
+
+| Category              | Technologies                                 |
+| --------------------- | -------------------------------------------- |
+| Programming Languages | Java, JavaScript, TypeScript                 |
+| Frontend Development  | React.js, HTML5, CSS3, Tailwind CSS, Vite    |
+| Backend Development   | Spring Boot, Node.js, FastAPI, REST APIs     |
+| Databases             | MySQL, MongoDB, PostgreSQL, Supabase, SQLite |
+| Development Tools     | Git, GitHub, VS Code, Postman                |
+| Deployment Platforms  | Vercel, Render, Netlify                      |
+| Core Computer Science | OOP, DSA, DBMS, Problem Solving              |
+
+\<div align="center">
+
+\<img src="[https://skillicons.dev/icons?i=java,js,ts,react,html,css,tailwind,spring,nodejs,mongodb,mysql,postgres,git,github,vscode](https://skillicons.dev/icons?i=java,js,ts,react,html,css,tailwind,spring,nodejs,mongodb,mysql,postgres,git,github,vscode)" alt="Technical Skills"/>
+
+\</div>
+
+---
+
+## FEATURED PROJECT
+
+### 3D Developer Portfolio
+
+An interactive 3D portfolio designed to present my technical skills, development experience, and software projects through a modern digital experience.
 
 **Key Features**
 
-- Interactive 3D environment powered by Three.js.
-- Premium dark black and navy interface.
-- Smooth animations and transitions.
-- Custom interactive cursor.
-- Scroll-based animations and interactions.
-- Responsive user interface.
-- Dedicated project showcase.
-- Resume download functionality.
+- Interactive 3D environment using Three.js.
+- Modern dark and navy visual interface.
+- Smooth animations and scroll interactions.
+- Responsive design for different screen sizes.
+- Project showcase and resume download.
 - Contact section with backend integration.
 
-**Tech Stack:** React.js | TypeScript | Three.js | Tailwind CSS | Framer Motion | Vite
+**Technology Stack:** React.js · TypeScript · Three.js · Tailwind CSS · Framer Motion · Vite
 
-🌐 [Live Portfolio](https://3-d-portfolio-prakash.vercel.app/)  
-💻 [Source Code](https://github.com/PrakashChaurasia959/3D-PORTFOLIO-PRAKASH)
+\<div align="center">
 
----
+\<a href="[https://3-d-portfolio-prakash.vercel.app](https://3-d-portfolio-prakash.vercel.app)">
+&#x20; \<img src="[https://img.shields.io/badge/VIEW_LIVE_PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/VIEW_LIVE_PORTFOLIO-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Live Portfolio"/>
+\</a>
+\<a href="[https://github.com/PrakashChaurasia959/3D-PORTFOLIO-PRAKASH](https://github.com/PrakashChaurasia959/3D-PORTFOLIO-PRAKASH)">
+&#x20; \<img src="[https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Source Code"/>
+\</a>
 
-## 🚀 My Projects
-
-### 🌾 AgriVision AI — Smart Agriculture Platform
-
-An AI-powered agriculture platform designed to provide intelligent farming insights.
-
-- Crop Disease Detection.
-- Smart Crop Recommendations.
-- Crop Yield Prediction.
-- Weather Forecasting.
-- AI-driven agricultural insights.
-- MongoDB integration.
-
-**Technologies:** React | TypeScript | FastAPI | Python | TensorFlow | MongoDB
-
-🌐 [Live Demo](https://agri-tech-ai-platform.vercel.app/) | 💻 [GitHub](https://github.com/PrakashChaurasia959/AgriTech-AI-Platform)
+\</div>
 
 ---
 
-### 🌍 EarthWatch — Global Environmental Monitoring
+## SELECTED PROJECTS
 
-An interactive environmental monitoring dashboard that explores global geographical and Earth observation information.
+### 01. AgriVision AI — Smart Agriculture Platform
 
-- Interactive global maps.
-- Geographical exploration.
+An AI-powered agriculture application designed to provide data-driven farming insights and intelligent agricultural recommendations.
+
+**Core Features**
+
+- Crop disease detection.
+- Crop recommendation system.
+- Crop yield prediction.
+- Weather information.
+- MongoDB database integration.
+
+**Technology:** React · TypeScript · FastAPI · Python · TensorFlow · MongoDB
+
+[Live Application](https://agri-tech-ai-platform.vercel.app/) · [GitHub Repository](https://github.com/PrakashChaurasia959/AgriTech-AI-Platform)
+
+---
+
+### 02. EarthWatch — Global Environmental Monitoring
+
+An interactive environmental monitoring dashboard that uses geographical visualization and global observation data.
+
+**Core Features**
+
+- Interactive geographical maps.
+- Environmental information dashboard.
 - NASA EONET integration.
 - USGS data integration.
-- Environmental information dashboard.
+- Map-based data visualization.
 
-**Technologies:** React | TypeScript | Leaflet | NASA EONET | USGS
+**Technology:** React · TypeScript · Leaflet · NASA EONET · USGS
 
-🌐 [Live Demo](https://earth-watch-global-monitoring-g0eh1ag97.vercel.app/) | 💻 [GitHub](https://github.com/PrakashChaurasia959/EarthWatch-Global-Monitoring)
+[Live Application](https://earth-watch-global-monitoring-g0eh1ag97.vercel.app/) · [GitHub Repository](https://github.com/PrakashChaurasia959/EarthWatch-Global-Monitoring)
 
 ---
 
-### 🌦️ WeatherVerse — World Weather Application
+### 03. WeatherVerse — World Weather Application
 
-A modern weather application providing weather information for cities around the world.
+A responsive weather application that provides weather information for cities around the world using a weather data API.
 
-- Global city weather search.
+**Core Features**
+
+- Global city search.
+- Weather information display.
 - Open-Meteo API integration.
 - Responsive interface.
-- Fast weather information access.
 
-**Technologies:** React | TypeScript | Vite | Open-Meteo API
+**Technology:** React · TypeScript · Vite · Open-Meteo API
 
-🌐 [Live Demo](https://weather-verse-world-weather.vercel.app/) | 💻 [GitHub](https://github.com/PrakashChaurasia959/WeatherVerse-World-Weather)
+[Live Application](https://weather-verse-world-weather.vercel.app/) · [GitHub Repository](https://github.com/PrakashChaurasia959/WeatherVerse-World-Weather)
 
 ---
 
-### 🛍️ Chromify — E-commerce Website
+### 04. Chromify — E-commerce Website
 
-A modern e-commerce application with customer shopping and administrative functionality.
+A modern e-commerce web application with shopping interface and administrative functionality.
 
-- Shopping interface.
+**Core Features**
+
+- Product browsing interface.
 - Admin login interface.
 - Product management.
 - Customer enquiry management.
 - Supabase integration.
 
-**Technologies:** React | JavaScript | Supabase | Vite
+**Technology:** React · JavaScript · Supabase · Vite
 
-🌐 [Live Demo](https://chromify-website.netlify.app/) | 💻 [GitHub](https://github.com/PrakashChaurasia959/Chromify-Website)
-
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,js,ts"/>
-</p>
-
-### Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind"/>
-</p>
-
-### Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,fastapi"/>
-</p>
-
-### Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,sqlite"/>
-</p>
-
-### Tools & Technologies
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman"/>
-</p>
-
-### Computer Science Fundamentals
-
-- Object-Oriented Programming (OOP)
-- Data Structures and Algorithms (DSA)
-- Database Management Systems (DBMS)
-- Problem Solving
-- Software Development Fundamentals
+[Live Application](https://chromify-website.netlify.app/) · [GitHub Repository](https://github.com/PrakashChaurasia959/Chromify-Website)
 
 ---
 
-## 📜 Certifications & Training
+## CERTIFICATIONS & TRAINING
 
-| Certification | Organization |
-|---|---|
-| Java Full Stack Development — 45-Day Training | Cyvanta Tech Quantum |
-| Full Stack Development Using MERN — Internship | UPTEC Computer Consultants Ltd. |
-| Artificial Intelligence — 7-Day Training | Angels Foundation |
-| JavaScript Assessment — 100% Score | Cyvanta Tech Quantum |
-| Mission Life Quiz | Certificate of Participation |
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=PrakashChaurasia959&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrakashChaurasia959&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=PrakashChaurasia959&theme=tokyonight&hide_border=true"/>
-
-</div>
+| Certification                                 | Organization                    |
+| --------------------------------------------- | ------------------------------- |
+| Java Full Stack Development — 45-Day Training | Cyvanta Tech Quantum            |
+| Full Stack MERN Development Internship        | UPTEC Computer Consultants Ltd. |
+| Artificial Intelligence — 7-Day Training      | Angels Foundation               |
+| JavaScript Assessment — 100% Score            | Cyvanta Tech Quantum            |
+| Mission Life Quiz                             | Certificate of Participation    |
 
 ---
 
-## 🎯 Professional Interests
+## GITHUB ANALYTICS
 
-<div align="center">
+\<div align="center">
 
-<img src="https://img.shields.io/badge/Java_Development-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Software_Engineering-6C63FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Backend_Development-2E7D32?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Full_Stack_Development-1572B6?style=for-the-badge"/>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=PrakashChaurasia959&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=PrakashChaurasia959\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics"/>
 
-</div>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=PrakashChaurasia959&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=PrakashChaurasia959\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Most Used Languages"/>
 
-Interested in developing reliable applications, exploring backend technologies, and contributing to impactful software engineering projects.
+\<br/>\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=PrakashChaurasia959&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=PrakashChaurasia959\&theme=github-dark-blue\&hide_border=true)" alt="GitHub Contribution Streak"/>
+
+\</div>
 
 ---
 
-## 🤝 Connect With Me
+## CURRENT LEARNING & PROFESSIONAL INTERESTS
 
-<div align="center">
+- Advanced Java and Object-Oriented Programming.
+- Spring Boot and backend application development.
+- Data Structures and Algorithms.
+- REST API design and integration.
+- Database management and optimization.
+- Full-stack application architecture.
+- Software development best practices.
 
-<a href="https://3-d-portfolio-prakash.vercel.app/">
-<img src="https://img.shields.io/badge/3D_PORTFOLIO-Explore-6C63FF?style=for-the-badge&logo=vercel"/>
-</a>
+---
 
-<a href="https://linkedin.com/in/prakash-chaurasia-a629132a1/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
+## LET'S CONNECT
 
-<a href="https://github.com/PrakashChaurasia959">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
-</a>
+I'm interested in software development, Java engineering, backend technologies, and opportunities to contribute to meaningful software projects.
 
-<br/><br/>
+\<div align="center">
 
-### Building Today. Innovating Tomorrow.
+\<a href="[https://3-d-portfolio-prakash.vercel.app](https://3-d-portfolio-prakash.vercel.app)">   \<img src="[https://img.shields.io/badge/Personal_Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Personal_Portfolio-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/> \</a> \<a href="[https://linkedin.com/in/prakash-chaurasia-a629132a1/](https://linkedin.com/in/prakash-chaurasia-a629132a1/)">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a> \<a href="[https://github.com/PrakashChaurasia959](https://github.com/PrakashChaurasia959)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a>
 
-**Thanks for visiting my GitHub profile! ⭐**
+\<br/>\<br/>
 
-</div>
+**Building with Purpose. Developing with Passion.**
+
+\</div>
