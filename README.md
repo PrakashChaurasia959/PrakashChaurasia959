@@ -35,24 +35,28 @@ I am an aspiring Software Developer focused on building practical software solut
 <div align="center">
 
 ### Programming Languages
+
 <img src="https://skillicons.dev/icons?i=java,js,ts" alt="Programming Languages"/>
 
 ### Frontend Development
+
 <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite" alt="Frontend Technologies"/>
 
 ### Backend & Database
+
 <img src="https://skillicons.dev/icons?i=spring,nodejs,python,fastapi,mongodb,mysql,postgres,supabase" alt="Backend and Database Technologies"/>
 
 ### Tools & Platforms
+
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify" alt="Development Tools"/>
 
 </div>
 
 ---
 
-## Featured Project
+## Featured Projects
 
-### 3D Developer Portfolio
+### 1. 3D Developer Portfolio
 
 <div align="center">
 
@@ -83,6 +87,33 @@ I am an aspiring Software Developer focused on building practical software solut
 
 ---
 
+### 2. QuickQR – Smart QR Code Generator
+
+<div align="center">
+
+<a href="https://quickqr-sigma.vercel.app/">
+<img width="100%" src="https://image.thum.io/get/width/1200/crop/700/noanimate/https://quickqr-sigma.vercel.app/" alt="QuickQR Project Preview"/>
+</a>
+
+**A modern QR Code Generator platform designed to create QR codes through a simple and user-friendly interface.**
+
+<a href="https://quickqr-sigma.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-Visit%20QuickQR-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="QuickQR Live Demo"/>
+</a>
+
+</div>
+
+**Technology:** React.js · TypeScript · Vite
+
+**Highlights**
+- Modern and clean user interface.
+- QR code generation platform.
+- Simple and user-friendly experience.
+- Responsive web application.
+- Live deployment on Vercel.
+
+---
+
 ## Other Projects
 
 <table>
@@ -93,11 +124,11 @@ I am an aspiring Software Developer focused on building practical software solut
 
 AI-powered smart agriculture platform.
 
-- Crop disease detection
-- Crop recommendation
-- Yield prediction
-- Weather information
-- MongoDB integration
+- Crop disease detection.
+- Crop recommendation.
+- Yield prediction.
+- Weather information.
+- MongoDB integration.
 
 **Tech:** React, TypeScript, FastAPI, TensorFlow, MongoDB
 
@@ -115,11 +146,11 @@ AI-powered smart agriculture platform.
 
 Global environmental monitoring and visualization platform.
 
-- Interactive maps
-- NASA EONET integration
-- USGS data integration
-- Environmental monitoring
-- Geographical visualization
+- Interactive maps.
+- NASA EONET integration.
+- USGS data integration.
+- Environmental monitoring.
+- Geographical visualization.
 
 **Tech:** React, TypeScript, Leaflet, NASA EONET, USGS
 
@@ -132,6 +163,7 @@ Global environmental monitoring and visualization platform.
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -139,10 +171,10 @@ Global environmental monitoring and visualization platform.
 
 Global weather application with city search and live weather information.
 
-- Global city search
-- Weather information
-- Open-Meteo API
-- Responsive interface
+- Global city search.
+- Weather information.
+- Open-Meteo API.
+- Responsive interface.
 
 **Tech:** React, TypeScript, Vite, Open-Meteo
 
@@ -160,11 +192,11 @@ Global weather application with city search and live weather information.
 
 Modern e-commerce website with product and administrative features.
 
-- Product browsing
-- Admin interface
-- Product management
-- Customer enquiries
-- Supabase integration
+- Product browsing.
+- Admin interface.
+- Product management.
+- Customer enquiries.
+- Supabase integration.
 
 **Tech:** React, JavaScript, Supabase, Vite
 
@@ -223,9 +255,11 @@ Modern e-commerce website with product and administrative features.
 <a href="https://3-d-portfolio-prakash.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
+
 <a href="https://linkedin.com/in/prakash-chaurasia-a629132a1/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+
 <a href="https://github.com/PrakashChaurasia959">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
